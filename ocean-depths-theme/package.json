@@ -1,0 +1,21 @@
+{
+  "name": "ocean-depths",
+  "displayName": "Ocean Depths",
+  "publisher": "s4ms1ll1us",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ocean Depths",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ocean-depths-color-theme.json"
+      }
+    ]
+  }
+}
